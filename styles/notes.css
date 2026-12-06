@@ -1,0 +1,7 @@
+.notes-page .all-notes { align-items: stretch; }
+.notes-page .note-form { max-width: 780px; }
+.notes-page .note-card { min-height: 170px; }
+@media (max-width: 760px) {
+  .notes-page .welcome-row { align-items: center; }
+  .notes-page .all-notes .note-card { min-height: 145px; }
+}

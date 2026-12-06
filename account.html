@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#effff2">
+  <meta name="description" content="Your personal Due student planner account.">
+  <title>My account — Due</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="styles/account.css?v=2">
+  <script src="firebase-adapter.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body data-page="account">
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="dashboard.html" aria-label="Due home"><span class="brand-mark">D</span><span>Due<span
+            class="brand-dot">.</span></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="primary-nav">
+        <a class="nav-link" href="dashboard.html"><span class="nav-icon">⌂</span>Overview</a>
+        <a class="nav-link" href="focusTimer.html"><span class="nav-icon">◷</span>Focus timer</a>
+        <a class="nav-link" href="addTask.html"><span class="nav-icon">＋</span>Add a task</a>
+        <a class="nav-link" href="notes.html"><span class="nav-icon">▤</span>Notes</a>
+      </nav>
+      <div class="sidebar-label list-label">YOUR SPACE</div>
+      <a class="nav-link" href="completed.html"><span class="nav-icon">✓</span>Completed</a>
+      <div class="sidebar-bottom"><a class="profile-mini active" href="account.html" aria-current="page"><span
+            class="avatar small-avatar">J</span><span><strong>Jane Doe</strong><small>Student
+              account</small></span><span class="profile-arrow">↗</span></a></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumbs">Workspace <span>/</span> <strong id="page-crumb">My account</strong></div>
+        <div class="topbar-right"><span class="today-label" id="today-label"></span><button
+            class="icon-button notification-button" aria-label="Notifications">♧<span
+              class="notification-dot"></span></button></div>
+      </header>
+      <section class="view active account-page" aria-labelledby="account-title">
+        <div class="page-intro centered-intro">
+          <h1 id="account-title">My account<span class="heading-period">.</span></h1>
+        </div>
+        <div class="account-card">
+          <div class="avatar account-avatar">J</div>
+          <h2>Jane Doe</h2>
+          <p class="account-subtitle">Student</p>
+          <div class="account-options">
+            <a href="editAccount.html">Edit account details <span>↗</span></a>
+            <a href="notifications.html">Notifications <span>↗</span></a>
+            <button type="button" id="clear-data">Clear my saved data <span>↗</span></button>
+          </div>
+          <button class="button button-light logout-button" id="sign-out">Log out</button>
+          <p class="account-footnote">Your tasks and notes are stored privately in this browser.</p>
+        </div>
+      </section>
+    </main>
+    <nav class="mobile-nav" aria-label="Mobile navigation"><a class="mobile-nav-link" href="dashboard.html"
+        aria-label="Overview"><span>⌂</span><small>Home</small></a><a class="mobile-nav-link" href="focusTimer.html"
+        aria-label="Focus timer"><span>◷</span><small>Focus</small></a><a class="mobile-add" href="addTask.html"
+        aria-label="Add task">＋</a><a class="mobile-nav-link" href="notes.html"
+        aria-label="Notes"><span>▤</span><small>Notes</small></a><a class="mobile-nav-link active" href="account.html"
+        aria-label="Account" aria-current="page"><span>♙</span><small>Me</small></a></nav>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+</body>
+
+</html>

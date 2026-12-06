@@ -1,0 +1,19 @@
+.dashboard-page .week-card {
+    max-width: 100%;
+}
+
+.dashboard-page .notes-preview {
+    margin-bottom: 4px;
+}
+
+.dashboard-page .focus-cta:hover {
+    background: white;
+}
+
+.button-dark{
+    text-decoration: none;
+}
+
+.focus-cta{
+    margin-top:15px;
+}

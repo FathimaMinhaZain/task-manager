@@ -1,0 +1,8 @@
+.focus-page { min-height: auto; }
+.focus-page .page-intro { margin-top: 37px; margin-bottom: 34px; }
+.focus-page .timer-card { max-width: 440px; }
+@media (max-width: 760px) {
+  .focus-page { min-height: auto; }
+  .focus-page .page-intro { margin-top: 18px; margin-bottom: 25px; }
+  .focus-page .timer-card { padding: 25px 22px 22px; }
+}

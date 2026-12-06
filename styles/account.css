@@ -1,0 +1,44 @@
+.account-page { min-height: auto; }
+.account-page .page-intro { margin-top: 28px; }
+.account-page .account-card { padding-top: 31px; }
+@media (max-width: 760px) {
+  .account-page { min-height: auto; }
+  .account-page .page-intro { margin-top: 18px; }
+}
+
+.account-options a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 13px;
+  border-bottom: 1px solid #e7efe8;
+  background: #f5fbf5;
+  color: #536459;
+  font-size: 11px;
+  text-decoration: none;
+}
+.account-options a:last-child { border-bottom: 0; }
+.account-options a:hover { background: #eaf7ed; }
+.account-options a span { margin-left: auto; color: #88a18f; }
+
+.breadcrumbs a { color: #738178; text-decoration: none; }
+.account-form { display: grid; text-align: left; }
+.account-form label { margin: 4px 0 7px; color: #394b3e; font-size: 11px; font-weight: 700; }
+.account-form input { width: 100%; height: 46px; margin-bottom: 16px; padding: 0 12px; border: 1px solid #dfe9e1; border-radius: 8px; background: #f9fcf9; color: var(--ink); }
+.account-form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
+.account-form-actions .button { text-decoration: none; }
+.notification-card { width: min(100%, 560px); padding: 8px 20px; text-align: left; }
+.notification-row { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 82px; border-bottom: 1px solid #e7efe8; }
+.notification-row:last-child { border-bottom: 0; }
+.notification-row strong,
+.notification-row small { display: block; }
+.notification-row strong { color: #405247; font-size: 12px; }
+.notification-row small { margin-top: 5px; color: #929e96; font-size: 10px; }
+.switch { position: relative; width: 42px; height: 24px; flex: 0 0 auto; }
+.switch input { position: absolute; opacity: 0; }
+.switch span { position: absolute; inset: 0; border-radius: 20px; background: #dce6df; cursor: pointer; transition: background .18s ease; }
+.switch span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: white; box-shadow: 0 2px 5px rgb(34 77 54 / 15%); transition: transform .18s ease; }
+.switch input:checked + span { background: var(--green); }
+.switch input:checked + span::after { transform: translateX(18px); }
+.switch input:focus-visible + span { outline: 3px solid #6db994; outline-offset: 3px; }

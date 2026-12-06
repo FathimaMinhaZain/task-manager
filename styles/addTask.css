@@ -1,0 +1,5 @@
+.add-task-page .page-intro { margin-bottom: 25px; }
+.add-task-page .task-form { max-width: 560px; }
+@media (max-width: 760px) {
+  .add-task-page .page-intro { margin-top: 17px; }
+}

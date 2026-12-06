@@ -1,0 +1,6 @@
+.completed-page .full-panel { min-height: 180px; }
+.completed-page .notes-preview { margin-top: 19px; }
+@media (max-width: 760px) {
+  .completed-page .welcome-row { align-items: flex-start; }
+  .completed-page .completed-total { flex: 0 0 auto; margin-top: 6px; }
+}
